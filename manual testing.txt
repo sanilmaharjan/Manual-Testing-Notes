@@ -373,10 +373,47 @@ what is breadcrumb?
 
 Module-3: Agile Testing + Jira Tool
 Agile/Scrum Process:
-What is Agile
-What is Scrum / Scrum Team
-What is Sprint
-What is User Story
+What is Agile?
+what is agile model/methodology/process?: It is an iterative and incremental approach. it is an iterative and incremental process. in agile we follow 2 principles: customer dont need to wait till the complete software is developed because we have to deliver software in bits and pieces for eg say 100 features given by the customer we will implement 5-10 features we develop and test it and will release a small piece of software as early as possible and when the user is trying the release at that time we take another 10 features and develop and test it and release another ver of software to the customer so like this customer dont need to wait for long time. so these are the main 2 principles followed in the agile process and the 3rd principle is we can accommodate the changes from the customer. in this model the communication and connection will be good between teams like customers, developer, business analyst & testers unlike other models. delivery is also fast in agile process
+Agile principles: customer dont need to wait for long time, we develop, test and release piece of software to the customer with few number of features, we can accept/accommodate requirement changes (it is only possible in agile process)
+Advantages:
+Requirement changes are allowed in any stage of development (or) We can accommodate Requirement changes in the middle of development.
+Releases will be very fast(Weekly)
+Customer no need to wait for long time.
+Good communication between team.
+It is very easy model to adopt.
+Disadvantage: Less focus on design and documentation since we deliver software very faster. less or no document at all.
+what is the main goal of agile?
+What is Scrum? : Scrum is a framework through which we build software product by following Agile Principles. Scrum includes group of people called as Scrum team. Normally contains 5-9 members.
+Agile vs Scrum
+What is Scrum Team?: Product Owner, Scrum Master, Dev Team, QA Team
+Product Owner:
+Define the features of the product
+Prioritize features according to market value
+Adjust features and priority every iteration, as needed
+Accept or reject work results
+Scrum Master:
+The main role is facilitating and driving the agile process
+Developers and QA:
+Develop and Test the software
+What are the terminologies that we need to understand in scrum? : User Story, Epic, Product Backlog, Sprint, Sprint Planning Meeting, Sprint Backlog, Scrum Meeting, Sprint Retrospective Meeting, Story Point, Story Point Estimation, Burndown Chart
+What is User Story? : A feature/model in a software
+what is Epic? : Collection of user stories.
+What is Product Backlog? : Contains a list of user stories. Prepared by product owner
+What is Sprint/Iteration? : Period of time to complete the user stories, decided by the product owner and team, usually 2-4 weeks of time.
+What is Sprint Planning Meeting? : Meeting conducts with the team to define what can be delivered in the sprint and duration.
+What is Sprint Backlog? : List of committed stories by Dev/QA for specific sprint
+What is Scrum Meeting? : Meeting conducted by Scrum Master everyday 15 mins. Called as scrum call/standup meeting. The following questions need to be answered:
+What did you do yesterday?
+What will you do today?
+Are there any impediments in your way?
+What is Sprint Retrospective Meeting? : Conducts meeting after completion of sprint. The entire team, including both the Scrum Master and the product owner should participate.
+What is Story Point? : Rough estimation of user stories, will be given by dev & qa in the form of fibonacci series.
+What is Story Point Estimation? :
+01123 5 8.....
+1 story point 1 hour/1 day (6 hours)
+Login ----> Dev-5 QA-3 = 8 Hours/ 1 Day
+What is Burndown Chart? : Shows how much work remaining in the sprint. Maintained by the scrum master daily. 1 story 3 days (18 hours)
 How to give story points / How to estimate user story
 What is Definition of Done and Definition of Ready
 Different Sprint Activities
@@ -391,6 +428,23 @@ Backlogs in JIRA
 Creating bugs in Jira
 How to write test cases in JIRA with Zephyr plugin
 Creating Test Cycles and Execute Test cases in Jira
+
+multiple tools are available in the software testing industry, we have bug tracking tool, test management tool, automation tool, performance testing tool, security testing tool, there are n number of tools for various purposes in testing. we can divide these tools into 2 different parts: test management tools,Bug/Defect reporting & tracking tools, automation tools(selenium), agile tools
+test management tools : instead of using templates in excel or word we can track all testing activities in a tool throughout the testing lifecycle. it organizes/manages/tracks the task. we can define requirements, write test scenarios-cases, update test case execution status, report bugs, close requirements. there are some other tools called bug tracking tools or defect tracking tools and those will only be used for tracking defects (used to report bugs instead of using templates). these tools have the features of bug/defect reporting & tracking tools
+
+agile tools: tools used to automate agile process, designed to track the agile tasks, all scrum related activities will be performed in the agile tool itself. we can also manage scrumboard, storyboard and we can also generate charts like burndown chart, velocity chart. example of tools are: jira, versionOne, teamcity
+
+jira is purely an agile management tool in which we can define and track each and every activities. this tool can be used by tester, developer, product owner or whoever is working on the team. in jira we can do test management activities but in jira but it doesn't provides test management activities by default so we cannot define test cases and bugs but we use special plugin called zephyr for test management activities like define test cases, write test cases, update status of test cases, report bugs, generate test reports.
+
+jira flavours:
+cloud:
+- pro (licensed)
+- free version: 10users/30days
+
+agile scrum activities in jira
+
+test management tools vs test automation tools vs bug/defect reporting & tracking tools
+what is jira workflow?
 
 old notes:
 1. What is Software?
@@ -626,6 +680,12 @@ how does agile framework works?
 what is Kanban & scrum? how do they work?
 in what cases our tests will be valid & invalid?
 are there 100% bug free products? can you deliver 100% bug free products?
+What is Agile Testing?
+Ans. Agile Testing is a practice that a QA follows in a dynamic environment where testing requirements keep changing according to the customer needs. It is done parallel to the development activity where testing team receives frequent small codes from the development team for testing.
+What is the difference between burn-up and burn-down chart?
+Ans. Burn-up and burn-down charts are used to keep track the progress of the project.
+Burn-up charts represent how much work has been completed in any project whereas Burn-down chart represents the remaining work in a project.
+what is velocity chart?
 
 from pages:
 𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧
